@@ -1,0 +1,12 @@
+{
+  "chainId": 99901,
+  "deployBlock": 17206739,
+  "owner": "0x526172b07D0D7ED08a6B044ddd66C3CD6594c32B",
+  "BillboardFeeVault": "0x709cBc1090ecD545c81970Dc5340089b999e5c5d",
+  "Billboard": "0xA2908EA480BBC17b59Efb317b1c0aFF1A63834Fe",
+  "creatorShareBps": 5000,
+  "raiseBps": 1000,
+  "holdFor": 86400,
+  "floor": "100000000000000000",
+  "token": ""
+}

@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    billboard: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    billboard: "0xA2908EA480BBC17b59Efb317b1c0aFF1A63834Fe" as `0x${string}` | "",
+    feeVault: "0x709cBc1090ecD545c81970Dc5340089b999e5c5d" as `0x${string}` | "",
     /** The $SIGN token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Billboard was deployed at. */
-  deployBlock: 0,
+  deployBlock: 17206739,
 
   /**
    * Ad ids this site won't show (text or link), e.g. scams or abuse. The ad stays on-chain and its slot still works;
