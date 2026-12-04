@@ -14,7 +14,7 @@ export const SITE = {
     billboard: "0xA2908EA480BBC17b59Efb317b1c0aFF1A63834Fe" as `0x${string}` | "",
     feeVault: "0x709cBc1090ecD545c81970Dc5340089b999e5c5d" as `0x${string}` | "",
     /** The $SIGN token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xc5E9fB8e114f9906f22eb667c3F94c9ddE38c9dc" as `0x${string}` | "",
   },
   /** Block Billboard was deployed at. */
   deployBlock: 17206739,
